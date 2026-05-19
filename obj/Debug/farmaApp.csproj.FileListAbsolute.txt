@@ -1,0 +1,10 @@
+C:\programming\c#Project\farmaApp\farmaApp\bin\Debug\farmaApp.exe.config
+C:\programming\c#Project\farmaApp\farmaApp\bin\Debug\farmaApp.exe
+C:\programming\c#Project\farmaApp\farmaApp\bin\Debug\farmaApp.pdb
+C:\programming\c#Project\farmaApp\farmaApp\obj\Debug\farmaApp.csproj.AssemblyReference.cache
+C:\programming\c#Project\farmaApp\farmaApp\obj\Debug\farmaApp.Properties.Resources.resources
+C:\programming\c#Project\farmaApp\farmaApp\obj\Debug\farmaApp.csproj.GenerateResource.cache
+C:\programming\c#Project\farmaApp\farmaApp\obj\Debug\farmaApp.csproj.CoreCompileInputs.cache
+C:\programming\c#Project\farmaApp\farmaApp\obj\Debug\farmaApp.exe
+C:\programming\c#Project\farmaApp\farmaApp\obj\Debug\farmaApp.pdb
+C:\programming\c#Project\farmaApp\farmaApp\obj\Debug\farmaApp.FormPedido.resources
